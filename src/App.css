@@ -1,0 +1,84 @@
+.page-shell {
+  width: min(720px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 72px 0;
+}
+
+.intro {
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.link-menu {
+  display: grid;
+  gap: 12px;
+}
+
+.share-link {
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: inherit;
+  display: block;
+  padding: 10px 12px;
+  text-decoration: none;
+  transition:
+    background 120ms,
+    border-color 120ms,
+    transform 120ms;
+}
+
+.share-link:hover {
+  background: var(--accent-bg);
+  border-color: var(--accent-border);
+  transform: translateY(-1px);
+}
+
+.share-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.share-link-2 {
+  border-radius: 10px;
+  padding: 14px 16px;
+}
+
+.share-link-3 {
+  background: var(--social-bg);
+  border-style: dashed;
+}
+
+.share-link-header {
+  align-items: baseline;
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+}
+
+.share-link-header span:first-child {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.share-link-header span:last-child {
+  color: var(--accent);
+  font-size: 12px;
+}
+
+.share-link-description {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.35;
+  margin-top: 3px;
+}
